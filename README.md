@@ -19,7 +19,7 @@
 <br>
 
 <p align="center">
-  <img alt="ポケットを開いた画面" src="docs/home.png" width="760">
+  <img alt="ポケットを開いた画面" src="docs/pocket.png" width="760">
 </p>
 
 ## まずはこれだけ
